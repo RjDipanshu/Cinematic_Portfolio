@@ -27,7 +27,7 @@ const educationData: EducationItem[] = [
     institution: 'Sagar Institute of Research & Technology (SIRT)',
     location: 'Bhopal, Madhya Pradesh',
     duration: '2022 — 2026',
-    grade: '7.42 / 10',
+    grade: '7.42',
     gradeLabel: 'CUMULATIVE CGPA',
     description:
       'Pursuing comprehensive engineering education focused on core computer science foundations, enterprise software architecture, full-stack web applications, and artificial intelligence.',
